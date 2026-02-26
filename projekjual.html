@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gadget Zone</title>
+    <!-- Bootstrap CSS ONLINE -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <!-- CSS sendiri -->
+    <link rel="stylesheet" href="jualStyle.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark main-color">
+    <div class="container-fluid">
+        <a class="navbar-brand me-auto" href="#">Gadget Zone</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Produk</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Promo</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">
+                        <i class="bi bi-cart"></i> Keranjang
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<!-- Banner -->
+<div class="container-fluid banner d-flex align-items-center">
+    <div class="container text-center">
+        <h1 class="text-light">Welcome in MyShop</h1>
+        <p class="text-light mb-4">what do you want to buy in my shop?</p>
+        <!-- Input Group -->
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="input-group input-group-lg">
+                    <select class="form-control" id="inputGroupSelect04">
+                        <option selected>LapTop Category</option>
+                        <option value="1">Gaming Laptop</option>
+                        <option value="2">netBook Laptop</option>
+                        <option value="3">ultraBook Laptop</option>
+                    </select>
+                    <button class="btn btn-outline-warning text-light" type="button">
+                        Search
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!--Promo-->
+<div class="container-fluid py-5">
+    <div class="container">
+        <h2 class="text-center mb-4">Promo Ramadhan Sale</h2>
+        <div class="row justify-content-center">
+            <!-- Card 1 -->
+            <div class="col-md-3">
+                <div class="card">
+                    <img src="laptop1.jpg" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            Special offer: Laptop Gaming
+                        </h5>
+                        <p class="card-text">
+                            Laptop dengan spek tinggi aman untuk semua game apa pun
+                        </p>
+                        <a href="#" class="btn btn-primary">Buy</a>
+                    </div>
+                </div>
+            </div>
+            <!-- PROMO 2 -->
+            <div class="col-md-3">
+                <div class="card">
+                    <img src="laptop2.png" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            Happy Hour: 15% DISKON!!!
+                        </h5>
+                        <p class="card-text">
+                            Laptop yang ringan desain premium yang fleksibel mengikuti setiap gerakmu.
+                        </p>
+                        <a href="#" class="btn btn-primary">Buy</a>
+                    </div>
+                </div>
+            </div>
+            <!-- PROMO 3 -->
+            <div class="col-md-3">
+                <div class="card">
+                    <img src="Laptop3.webp" class="card-img-top" >
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            Good News for You 25% off your Laptop
+                        </h5>
+                        <p class="card-text">
+                        desain tipis, ringan, dan mudah dibawa kemana-mana,cocok untuk kerja harian.
+                        </p>
+                        <a href="#" class="btn btn-primary">Buy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!--Section Pelayanan-->
+<div class="container-fluid py-5 pelayanan">
+    <div class="container">
+        <h2 class="text-center text-light mb-5">Kami Melayani Pembayaran</h2>
+
+        <div class="row justify-content-center text-center text-light">
+
+            <!-- Delivery -->
+            <div class="col-sm-6 col-lg-3 mb-4 pelayanan-content">
+                <div class="d-flex justify-content-center mb-3">
+                    <div class="icon-circle rounded-circle d-flex align-items-center justify-content-center border border-light border-2">
+                         <i class="bi bi-bicycle fs-3 text-light"></i>
+                    </div>
+                </div>
+                <h5 class="text-light">CASH</h5>
+                <p class="text-light">Menjamin kelancaran operasional, dan memberikan fleksibilitas untuk kebutuhan mendesak</p>
+            </div>
+
+            <!-- Take Away -->
+            <div class="col-sm-6 col-lg-3 mb-4 pelayanan-content">
+                <div class="d-flex justify-content-center mb-3">
+                    <div class="icon-circle rounded-circle d-flex align-items-center justify-content-center border border-light border-2">
+                        <i class="bi bi-cart3"></i>
+                    </div>
+                </div>
+                <h5 class="text-light">CREDIT</h5>
+                <p class="text-light">metode pembayaran yang bisa di cicil tanpa bunga jika menggunakan angsuran kurang dari 10 bulan.</p>
+            </div>
+
+            <!-- Dine In -->
+            <div class="col-sm-6 col-lg-3 mb-4 pelayanan-content">
+                <div class="d-flex justify-content-center mb-3">
+                    <div class="icon-circle rounded-circle d-flex align-items-center justify-content-center border border-light border-2">
+                        <i class="bi bi-cup-straw fs-3 text-light"></i>
+                    </div>
+                </div>
+                <h5 class="text-light">DEBIT</h5>
+                <p class="text-light">Metode pembayaran yang paling cepat, metodepembayaran yang sangat mudah dan cepat</p>
+            </div>
+
+        </div>
+    </div>
+</div>
+<!-- Section Product -->
+
+<div class="container-fluid py-5 menu-favorit best">
+    <div class="container">
+        <h2 class="text-center mb-5">Yang Paling Banyak Dibeli</h2>
+
+        <div class="row justify-content-center">
+
+            <!-- Card 1 -->
+            <div class="col-sm-6 col-lg-3 mb-4 menu-favorit-content">
+                <div class="card border-0 shadow-sm">
+                    <img src="laptop5.jpg" class="card-img-top" alt="Sport Sandal" style="height: 210px; object-fit: cover;">
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold" style="color: #0a0a0a;">Laptop gaming </h5>
+                        <p class="card-text text-muted small">Performa tinggi dengan grafis tajam dan desain keren. Cocok untuk gaming, editing, hingga streaming tanpa hambatan.</p>
+                        <p class="fw-bold" style="color: #FFC107;">Rp18.500.000</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-sm-6 col-lg-3 mb-4 menu-favorit-content">
+                <div class="card border-0 shadow-sm">
+                    <img src="laptop1.jpg" class="card-img-top" alt="Casual Black Sandal" style="height: 210px; object-fit: cover;">
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold" style="color: #0a0a0a;">Laptop gaming</h5>
+                        <p class="card-text text-muted small">Tenaga maksimal dengan tampilan RGB stylish. Siap memberikan pengalaman gaming yang cepat, mulus, dan lebih seru.</p>
+                        <p class="fw-bold" style="color: #FFC107;">Rp18.500.000</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-sm-6 col-lg-3 mb-4 menu-favorit-content">
+                <div class="card border-0 shadow-sm">
+                    <img src="laptop2.png" class="card-img-top" alt="Brown Modern Sanda" style="height: 210px; object-fit: cover;">
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold" style="color: #0a0a0a;">Laptop kerja</h5>
+                        <p class="card-text text-muted small">Desain tipis dan elegan dengan performa stabil. Ideal untuk sekolah, kuliah, dan kebutuhan kerja sehari-hari.</p>
+                        <p class="fw-bold" style="color: #FFC107;">Rp9.800.000</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="col-sm-6 col-lg-3 mb-4 menu-favorit-content">
+                <div class="card border-0 shadow-sm">
+                    <img src="laptop4.jpg" class="card-img-top" alt="Tofu Rice" style="height: 210px; object-fit: cover;">
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold" style="color: #0a0a0a;">Laptop kerja</h5>
+                        <p class="card-text text-muted small">Responsif, nyaman digunakan, dan hemat daya. Pilihan tepat untuk menunjang produktivitas harian Anda.</p>
+                        <p class="fw-bold" style="color: #FFC107;">Rp8.450.000</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Tombol -->
+        <div class="text-center mt-3">
+            <button class="btn btn-warning btn-lg text-light px-4">Lihat Lainnya</button>
+        </div>
+
+    </div>
+</div>
+<!--testi-->
+<div class="container-fluid py-5 testimony">
+    <div class="container">
+        <h2 class="text-center text-light mb-2">Apa Kata Customer</h2>
+        <p class="text-center mb-5" style="color: rgba(255,255,255,0.6); font-size: 0.95rem;">Kepuasan pelanggan adalah prioritas kami</p>
+
+        <div class="row g-4">
+
+            <!-- Card 1 -->
+            <div class="col-sm-6 col-lg-4">
+                <div class="testimony-card">
+                    <div class="quote-icon">"</div>
+                    <h5>Barang ori</h5>
+                    <div class="author">— Rina Oktaviani</div>
+                    <div class="stars">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    </div>
+                    <p>Laptopnya original dan performanya sesuai deskripsi, sangat puas belanja di sini.</p>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-sm-6 col-lg-4">
+                <div class="testimony-card">
+                    <div class="quote-icon">"</div>
+                    <h5>Adminya gercep</h5>
+                    <div class="author">— Bagas Saputra</div>
+                    <div class="stars">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                    </div>
+                    <p>Pelayanannya ramah dan fast respon, jadi nggak bingung waktu pilih tipe laptop</p>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-sm-6 col-lg-4">
+                <div class="testimony-card">
+                    <div class="quote-icon">"</div>
+                    <h5>Barang Original dan Bergaransi</h5>
+                    <div class="author">— Rahma</div>
+                    <div class="stars">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i>
+                    </div>
+                    <p>Banyak pilihan laptop gaming dan kerja dengan harga bersaing. </p>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="col-sm-6 col-lg-4">
+                <div class="testimony-card">
+                    <div class="quote-icon">"</div>
+                    <h5>banyak metode pembayaran</h5>
+                    <div class="author">— Andi Pratama</div>
+                    <div class="stars">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    </div>
+                    <p>Proses pembayaran mudah, bisa cash maupun transfer.</p>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="col-sm-6 col-lg-4">
+                <div class="testimony-card">
+                    <div class="quote-icon">"</div>
+                    <h5>Penguriman aman</h5>
+                    <div class="author">— Nabila Aulia</div>
+                    <div class="stars">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                    </div>
+                    <p>Pengiriman cepat dan packing aman, barang sampai tanpa lecet.</p>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="col-sm-6 col-lg-4">
+                <div class="testimony-card">
+                    <div class="quote-icon">"</div>
+                    <h5>laptopnya berkualitas terjamin</h5>
+                    <div class="author">— Fajar adi</div>
+                    <div class="stars">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    </div>
+                    <p>Setelah dipakai beberapa hari, laptopnya lancar dan tidak ada kendala sama sekali.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!--Reservasi-->
+<div class="container-fluid py-5">
+    <div class="container">
+        <h2 class="text-center mb-2">Reservasi</h2>
+        <p class="text-center text-muted mb-5">Jangan sampai kehabisan barang berkualitas. Ayo beli !!!</p>
+
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+
+                <div class="mb-3">
+                    <label class="form-label">Nama</label>
+                    <input type="text" class="form-control">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">No. Kontak</label>
+                    <input type="text" class="form-control">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Tanggal</label>
+                    <input type="number" class="form-control">
+                </div>
+
+                <div class="d-grid">
+                    <button class="btn btn-warning text-light">Reservasi</button>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- SECTION FOOTER -->
+<div class="container-fluid py-5 footer">
+    <div class="container">
+
+       
+        <h5 class="text-center text-light mb-3">Temui Kami</h5>
+
+        <div class="d-flex justify-content-center mb-5" style="gap: 70px">
+            <a href="https://facebook.com/username" target="_blank" class="social-icon">
+                <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://instagram.com/username" target="_blank" class="social-icon">
+                <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://twitter.com/username" target="_blank" class="social-icon">
+                <i class="bi bi-twitter-x"></i>
+            </a>
+            <a href="https://youtube.com/@username" target="_blank" class="social-icon">
+                <i class="bi bi-youtube"></i>
+            </a>
+        </div>
+
+        <!-- Subscribe -->
+        <h5 class="text-center text-light mb-1">Subscribe</h5>
+        <p class="text-center text-muted mb-3">untuk informasi tentang promo</p>
+
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="input-group">
+                    <input type="email" class="form-control" placeholder="Ketikkan Email">
+                    <button class="btn btn-warning text-light">Subscribe</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+
+<footer class=" text-light py-4">
+    <div class="container">
+
+        <div class="row text-center text-md-start">
+
+            <div class="col-md-4 mb-3 mb-md-0">
+                <h5 class="fw-bold">Toko Saya</h5>
+                <p class="text-muted small"> nyaman, dan harga terjangkau 
+                    <br>
+                untuk semua kalangan.</p>
+            </div>
+
+            <div class="col-md-4 mb-3 mb-md-0">
+                <h6 class="fw-bold mb-3">Navigasi</h6>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-muted text-decoration-none">Home</a></li>
+                    <li><a href="#" class="text-muted text-decoration-none">Produk</a></li>
+                    <li><a href="#" class="text-muted text-decoration-none">Promo</a></li>
+                    <li><a href="#" class="text-muted text-decoration-none">Reservasi</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-md-4">
+                <h6 class="fw-bold mb-3">Kontak</h6>
+                <ul class="list-unstyled text-muted small">
+                    <li class="mb-1"><i class="bi bi-geo-alt-fill me-2"></i>Jl. Sudirman No. 90, Mojokertro</li>
+                    <li class="mb-1"><i class="bi bi-telephone-fill me-2"></i>+62 123 3456 6789</li>
+                    <li><i class="bi bi-envelope-fill me-2"></i>GadgetZone@email.com</li>
+                </ul>
+            </div>
+        </div>
+        <hr class="border-secondary mt-4 mb-3">
+        <p class="text-center text-muted small mb-0">
+            &copy; 2026 Toko Saya. All Rights Reserved.
+        </p>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
